@@ -1347,7 +1347,7 @@ if prime=="PM336" :
     #if WL==32 :
     #    karatsuba=True
 
-if prime=="PM383" :
+if prime=="M383" or prime=="HELIOS383" :
     p=2**383-187
 
 if prime=="C414" :

@@ -103,6 +103,13 @@
     const char n1[]=   "32120347457078878f77b707c070707077a07707b7b0707070722325235713427270707077a07707b7b07070707223252307707b7b070707072232523688A3";    
     const char n2[]=   "19235279279432f249b298a876788d86294e02842092769136c086038b1812383a13427294582948924358f98985956A077b707c070707077a07707b7b0707";
 #endif
+#ifdef HELIOS383
+    const char order[]="7fffffffffffffffffffffffffffffffffffffffffffffffb63ee99829cad5ad95c413bf422c18410871b8078482190f";
+    const char r1[]=   "24cdadba5330be69f764d6a8bf2dc51c7b5cb6cb03d743db8e4258c498b8e6ebf5926124a5927ca6657fb1d5e25bf94e";
+    const char r2[]=   "5b325245accf4196089b295740d23ae384a34934fc28bc2427fc90d39111eec1a031b29a9c999b9aa2f20631a2261fc1";
+    const char n1[]=   "4777ce7477f07ec853091d19404c76c1c98d2b38a2ad90d9037e427195a4d4bf43a878bac548036713ce0b40646d78d3";
+    const char n2[]=   "4897a41a9b2cdac5ae375870ab18c84c5c8d246118985fefc081e0de0dd8f536c35057f979ee12d92c63455d98b0866b";
+#endif
 
 static int char2int(char input)
 {
@@ -207,6 +214,9 @@ int main() {
 #endif
 #ifdef ED500
     printf("ED500 Edwards curve, %d bit code\n",(int)WORDLENGTH);
+#endif
+#ifdef HELIOS383
+    printf("HELIOS383 Weierstrass curve, %d bit code\n",(int)WORDLENGTH);
 #endif
     //order=r1+r2
     printf("Generator= \n");

@@ -1581,7 +1581,7 @@ if prime=="C2065" :
 if prime=="PM336" :
     p=2**336-3
 
-if prime=="PM383" :
+if prime=="M383" or prime=="HELIOS383" :
     p=2**383-187
 
 if prime=="C41417" :
