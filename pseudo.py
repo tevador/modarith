@@ -339,7 +339,7 @@ def modsubf(n,m) :
         str+="\t(void)prop(n);\n" 
     else :
         for i in range(0,N) :
-            str+="\tn[{}]+=0x{:x};\n".format(i,pdg[i])   # 2p+a-b without carry propagation, but all individual limbs of result > 0 
+            str+="\tn[{}]+=0x{:x};\n".format(i,pdg[i])   # 3p+a-b without carry propagation, but all individual limbs of result > 0
     str+="}\n"
     return str
 
@@ -1743,7 +1743,7 @@ if veryfastsub:
 # process prime limbs so that 2*limb>radix
     pdg=makebig(p,base,N)
     for i in range(0,N) :
-        pdg[i]*=2       # limbs of 2p      
+        pdg[i]*=3       # limbs of 3p (2p can overflow in modsubf)
 
 # Do we need to propagate carries a bit further?
 carry_on=False
